@@ -88,9 +88,93 @@ The AI is assigned a specific role.
 ### Topic:
 
 **The Basics of Blockchain Technology**
+## METHODOLOGY
 
-### Key Concepts Covered:
+## Step 1: Select AI Platforms
 
-* Distributed ledger
-* Decentralization
+The experiment was conducted using:
+
+* ChatGPT
+* Gemini
+* Claude
+* Copilot
+
+## Step 2: Apply Prompting Techniques
+
+Each platform was tested using:
+
+* Zero-shot
+* Few-shot
+* Chain-of-Thought
+* Role-based prompts
+
+## Step 3: Generate Summaries
+
+The same blockchain article was summarized using each prompt type.
+
+## Step 4: Evaluate Outputs
+
+The summaries were evaluated based on:
+
+* Accuracy
+* Coherence
+* Simplicity
+* Speed
+* User Experience
+
+---
+
+## EVALUATION TABLE
+
+| Platform | Prompt Type      | Accuracy  | Coherence | Simplicity | Speed    | User Experience |
+| -------- | ---------------- | --------- | --------- | ---------- | -------- | --------------- |
+| ChatGPT  | Role-based       | Excellent | Excellent | Excellent  | Fast     | Excellent       |
+| ChatGPT  | Chain-of-Thought | Excellent | Very Good | Good       | Moderate | Very Good       |
+| Gemini   | Few-shot         | Very Good | Good      | Very Good  | Fast     | Good            |
+| Claude   | Role-based       | Very Good | Excellent | Excellent  | Moderate | Excellent       |
+| Copilot  | Zero-shot        | Good      | Good      | Moderate   | Fast     | Good            |
+
+---
+
+
+## ADVANTAGES OF PROMPT ENGINEERING
+
+* Improves response quality
+* Enhances clarity and simplicity
+* Reduces ambiguity
+* Produces audience-specific outputs
+* Increases AI efficiency
+
+---
+
+## LIMITATIONS
+
+* Results vary across platforms
+* Longer prompts may increase response time
+* Some AI systems oversimplify technical content
+* AI-generated summaries may occasionally omit important details
+
+---
+
+---
+## OUTPUT
+
+<img width="1694" height="929" alt="image" src="https://github.com/user-attachments/assets/0c824f7e-ec1c-4d29-bfb5-37e2bde094d3" />
+
+---
+
+## RESULT
+
+The experiment showed that the combination of **Role-based Prompting with ChatGPT** provided the best balance of accuracy, coherence, simplicity, and user experience for educational text summarization.
+
+Chain-of-Thought prompting produced highly logical summaries, while Few-shot prompting improved consistency. Overall, prompt engineering significantly enhanced AI summarization performance across all platforms.
+
+---
+
+## CONCLUSION
+
+This experiment demonstrated that prompting strategies greatly influence the quality of AI-generated summaries. Different AI platforms respond uniquely to various prompt styles. Role-based prompting proved most effective for generating understandable summaries for undergraduate students.
+
+The study highlights the importance of prompt engineering in educational content generation and shows how AI platforms can assist in simplifying technical information efficiently.
+
 ---
